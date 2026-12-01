@@ -1,0 +1,10 @@
+{
+  "take": "../../../../films/your-film/take",
+  "log": "../../../../films/your-film/RUN-STATE.md",
+  "gaps": [0, 0, 0.25, 0.3, 0, 0.5, 0, 0],
+  "unbroken": [[2, 3]],
+  "lead1": 0.02,
+  "min_lead": 0.03,
+  "min_tail": 0.05,
+  "sound_levels": { "well": 16.0, "just": 9.0, "loud": 4.0 }
+}

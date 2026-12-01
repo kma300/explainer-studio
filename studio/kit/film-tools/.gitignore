@@ -1,0 +1,5 @@
+out/
+public/
+node_modules/
+audio/__pycache__/
+tools/__pycache__/

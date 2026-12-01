@@ -1,0 +1,27 @@
+# No media in the repository: footage, voice, renders, reference videos, music, fonts.
+*.mp4
+*.mov
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.aif
+*.aiff
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.ttf
+*.otf
+
+node_modules/
+out/
+__pycache__/
+.DS_Store
+
+# The animated-video skill is installed by each user and is not part of this repository.
+.claude/skills/animated-video/
+
+# Your own reference videos and everything made from them.
+reference/*
+!reference/README.md
