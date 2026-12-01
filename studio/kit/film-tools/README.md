@@ -37,7 +37,7 @@ The kit builds on files from the animated-video skill's templates, which are not
 
 Then change three things in `src/lib.ts`, because this kit times the film with `tools/timeline.py` and not with the skill's `align.py`:
 
-- It imports `./vo_env.json`, which `align.py` writes and this kit does not. Remove that import and `voLevel`.
+- It imports `./vo_env.json`, which `align.py` writes and this kit does not. Remove that import, the `ENV` line that reads it, and `voLevel`.
 - Its `TOTAL` is the last word plus 1.2 s. Remove it, and take `TOTAL` from `src/timeline.ts`, which is the film's real length with its gaps.
 - Its `ACTS` holds placeholder phrases that `cue` cannot find in your words, so the file throws when it loads. Replace them with your film's, or remove `ACTS`.
 
@@ -105,4 +105,4 @@ A script that cannot get the turn prints who holds it and waits. Holding the tur
 
 ## What was checked in this copy
 
-This copy was made from a working private kit, with names and personal paths taken out and the skill's own files left for you to copy in. Its Python and shell files parse, and `src/timeline.ts` type-checks beside the skill's `lib.ts`. No still and no render has been run from this copy.
+This copy was made from a working private kit, with names and personal paths taken out and the skill's own files left for you to copy in. Its Python and shell files parse, and `src/timeline.ts` type-checks and runs beside the skill's `lib.ts` once the three changes above are made. No still and no render has been run from this copy.
