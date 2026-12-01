@@ -11,8 +11,10 @@ This repository holds the rules, the planning sheet, the director's page, and th
 - `studio/DIRECTOR.md`: the page a fresh agent reads to turn a script into a storyboard.
 - `studio/kit/film-tools/`: the starter for a film's Remotion project: timing to your take, stills, renders, sound effects, and measurements. Its `README.md` has the commands.
 - `tools/`: checks on a script and on a rendered film.
+- `briefs/`: the briefs a fresh agent gets for the reader check, the director's storyboard, and the study of a reference video.
+- `errors-and-patterns.md`: the mistakes log, started with the lessons these rules were learned from.
 - `reference/`: where your own reference videos go.
-- `RUN-STATE.md` and `errors-and-patterns.md`: the run log and the mistakes log, empty to start.
+- `RUN-STATE.md`: the run log, empty to start.
 
 ## What you add
 
